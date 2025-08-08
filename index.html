@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Natur Fitness | Tu gimnasio en Algeciras</title>
+  <meta name="description" content="Sala de musculación, Zumba, Pilates, NaturPump, Kickboxing y Taekwondo infantil. Avd. Oceanía Residencial San Marcos 2. Prueba un día por 3,99€." />
+  <link rel="preload" href="assets/hero.jpg" as="image" />
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- SEO Local -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HealthClub",
+    "name": "Natur Fitness",
+    "image": "https://tudominio.com/assets/hero.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Avd. Oceanía, Residencial San Marcos 2",
+      "addressLocality": "Algeciras",
+      "addressCountry": "ES"
+    },
+    "telephone": "+34 856 06 93 52",
+    "sameAs": ["https://instagram.com/natur_fitnes"],
+    "openingHoursSpecification": [
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"22:30"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"14:00"}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img src="assets/logo.png" alt="Logo Natur Fitness" />
+        <span>Natur Fitness</span>
+      </a>
+
+      <nav id="nav" class="nav">
+        <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" onclick="toggleMenu()">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-list">
+          <li><a href="#tarifas">Tarifas</a></li>
+          <li><a href="#clases">Clases</a></li>
+          <li><a href="#horarios">Horarios</a></li>
+          <li><a href="#instalaciones">Instalaciones</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a class="btn btn-primary" href="#cta">Prueba por 3,99€</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="cta">
+    <img class="hero-bg" src="assets/hero.jpg" alt="Sala de musculación Natur Fitness" />
+    <div class="container hero-content">
+      <h1>Entrena fuerte. <span class="accent">Sin excusas.</span></h1>
+      <p>Musculación + clases colectivas en Algeciras. ¡Empieza hoy!</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#contacto">Probar 1 día por 3,99€</a>
+        <a class="btn btn-outline" href="#tarifas">Ver tarifas</a>
+      </div>
+      <div class="badges">
+        <span>✨ Matrícula gratuita</span>
+        <span>💪 Gran sala de musculación</span>
+        <span>📍 Avd. Oceanía (Res. San Marcos 2)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section class="features">
+    <div class="container grid-3">
+      <article class="card">
+        <h3>Sala de Musculación</h3>
+        <p>Máquinas y libres para todos los niveles, ambiente top.</p>
+      </article>
+      <article class="card">
+        <h3>Clases</h3>
+        <p>Zumba, Pilates, NaturPump, Kickboxing y Taekwondo infantil.</p>
+      </article>
+      <article class="card">
+        <h3>Día suelto</h3>
+        <p>Si no eres socio, entrena por solo <strong>4€</strong>.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Tarifas -->
+  <section id="tarifas" class="pricing">
+    <div class="container">
+      <h2>Tarifas</h2>
+      <div class="price-grid">
+        <div class="price-card">
+          <h3>Individual</h3>
+          <p class="price">34,90€<span>/mes</span></p>
+          <ul>
+            <li>Sala de musculación</li>
+            <li>Clases: Zumba, Pilates, NaturPump</li>
+            <li>Acceso todos los días</li>
+          </ul>
+          <a class="btn btn-primary" href="#contacto">Quiero apuntarme</a>
+        </div>
+        <div class="price-card">
+          <h3>Parejas</h3>
+          <p class="price">29,95€<span>/persona</span></p>
+          <ul>
+            <li>Sala de musculación</li>
+            <li>Clases incluidas</li>
+            <li>Acceso todos los días</li>
+          </ul>
+          <a class="btn" href="#contacto">Pedir info</a>
+        </div>
+        <div class="price-card">
+          <h3>Familias (3)</h3>
+          <p class="price">23,30€<span>/persona</span></p>
+          <ul>
+            <li>Sala de musculación</li>
+            <li>Clases incluidas</li>
+            <li>Acceso todos los días</li>
+          </ul>
+          <a class="btn" href="#contacto">Pedir info</a>
+        </div>
+      </div>
+
+      <div class="addons">
+        <div class="addon"><strong>Clases colectivas:</strong> 25€/mes p/p</div>
+        <div class="addon"><strong>Kickboxing (3 días/sem):</strong> 30€/mes</div>
+        <div class="addon"><strong>Kickboxing + Sala:</strong> 50€/mes</div>
+        <div class="addon"><strong>Taekwondo infantil (2 días/sem):</strong> 25€/mes</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clases -->
+  <section id="clases" class="classes">
+    <div class="container">
+      <h2>Clases</h2>
+      <div class="grid-4">
+        <article class="class-card">
+          <h3>Zumba</h3>
+          <p>Cardio a ritmo de música. Ideal para empezar.</p>
+        </article>
+        <article class="class-card">
+          <h3>Pilates</h3>
+          <p>Fuerza, flexibilidad y control postural.</p>
+        </article>
+        <article class="class-card">
+          <h3>NaturPump</h3>
+          <p>Trabajo con barra y discos para todo el cuerpo.</p>
+        </article>
+        <article class="class-card">
+          <h3>Kickboxing</h3>
+          <p>Técnica, resistencia y disciplina. 3 días/sem.</p>
+        </article>
+      </div>
+      <p class="classes-note">¿Horarios de clases? Escríbenos y te enviamos el calendario actualizado.</p>
+      <a class="btn btn-primary" href="#contacto">Reservar plaza</a>
+    </div>
+  </section>
+
+  <!-- Horarios -->
+  <section id="horarios" class="hours">
+    <div class="container">
+      <h2>Horarios</h2>
+      <div class="hours-grid">
+        <div class="hour-item"><strong>Lunes a viernes:</strong> 08:00–22:30</div>
+        <div class="hour-item"><strong>Sábados:</strong> 10:00–14:00</div>
+        <div class="hour-item"><strong>Domingos:</strong> Cerrado</div>
+        <div class="hour-item"><strong>Festivos:</strong> 10:00–14:00</div>
+      </div>
+      <small>*En fechas especiales publicamos horario en <a href="avisos-especiales.html">Avisos especiales</a> o en Instagram <a href="https://instagram.com/natur_fitnes" target="_blank" rel="noopener">@natur_fitnes</a>.</small>
+    </div>
+  </section>
+
+  <!-- Instalaciones / Galería -->
+  <section id="instalaciones" class="gallery">
+    <div class="container">
+      <h2>Instalaciones</h2>
+      <div class="grid-3 gallery-grid">
+        <img src="assets/gallery/1.jpg" alt="Máquinas Natur Fitness" />
+        <img src="assets/gallery/2.jpg" alt="Sala de pesas" />
+        <img src="assets/gallery/3.jpg" alt="Zona cardio" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="contact">
+    <div class="container contact-grid">
+      <div>
+        <h2>Contacto</h2>
+        <p><strong>Tel:</strong> <a href="tel:+34856069352">856 06 93 52</a></p>
+        <p><strong>Dirección:</strong> Avd. Oceanía, Residencial San Marcos 2, Algeciras</p>
+        <p>
+          <a class="btn" target="_blank" rel="noopener" href="https://instagram.com/natur_fitnes">Instagram @natur_fitnes</a>
+        </p>
+        <iframe
+          class="map"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Avd.+Ocean%C3%ADa+Residencial+San+Marcos+2,+Algeciras&output=embed">
+        </iframe>
+      </div>
+
+      <form class="form" onsubmit="handleSubmit(event)">
+        <label>Nombre<input required name="nombre" /></label>
+        <label>Teléfono<input required name="telefono" type="tel" /></label>
+        <label>Email<input name="email" type="email" /></label>
+        <label>Interés
+          <select name="interes">
+            <option>Sala</option>
+            <option>Clases</option>
+            <option>Kickboxing</option>
+            <option>Taekwondo infantil</option>
+          </select>
+        </label>
+        <label>Mensaje<textarea name="mensaje" rows="4" placeholder="Cuéntanos en qué te ayudamos"></textarea></label>
+        <label class="consent">
+          <input type="checkbox" required /> Acepto la <a href="privacidad.html" target="_blank">política de privacidad</a>.
+        </label>
+        <button class="btn btn-primary" type="submit">Enviar</button>
+        <p id="form-msg" class="form-msg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Natur Fitness · Algeciras</p>
+      <nav>
+        <a href="aviso-legal.html">Aviso legal</a>
+        <a href="privacidad.html">Privacidad</a>
+        <a href="cookies.html">Cookies</a>
+        <a href="avisos-especiales.html">Avisos especiales</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
